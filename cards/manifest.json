@@ -1,5 +1,5 @@
 {
- "version": "aa45ec5fbbba",
+ "version": "eacb04bbe511",
  "cards": [
   {
    "num": "0140",
@@ -920,7 +920,7 @@
    "rev": "0711fed629",
    "fx": [
     {
-     "type": "holo",
+     "type": "foil",
      "colors": [
       "#ffd36b",
       "#ff9ad1",
@@ -929,8 +929,9 @@
      ],
      "angle": 125,
      "period": 0.32,
-     "travel": 1.4,
-     "opacity": 0.15,
+     "strength": 0.3,
+     "glare": 0.3,
+     "lines": 2.5,
      "blend": "overlay"
     }
    ]
