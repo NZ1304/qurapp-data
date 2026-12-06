@@ -1,5 +1,5 @@
 {
- "version": "36d0625de68a",
+ "version": "04f9561aad83",
  "cards": [
   {
    "num": "0140",
@@ -62,7 +62,7 @@
       "#ffe0d0"
      ],
      "count": 70,
-     "size": 0.8,
+     "size": 1.1,
      "burst": 2.6,
      "region": [
       [
@@ -312,7 +312,7 @@
       "#8fd0ff"
      ],
      "count": 110,
-     "size": 0.7,
+     "size": 1.2,
      "spread": 0.018,
      "paths": [
       [
@@ -693,7 +693,7 @@
      "angle": 125,
      "period": 0.32,
      "travel": 1.4,
-     "opacity": 0.55,
+     "opacity": 0.3,
      "blend": "overlay"
     }
    ]
@@ -728,7 +728,7 @@
       "#8fe3ea"
      ],
      "count": 130,
-     "size": 0.6,
+     "size": 1.1,
      "region": [
       [
        0.35,
