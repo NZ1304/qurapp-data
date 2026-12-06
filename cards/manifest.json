@@ -1,5 +1,5 @@
 {
- "version": "584cd0f01fc5",
+ "version": "d02cb8db84b3",
  "cards": [
   {
    "num": "0140",
@@ -30,12 +30,14 @@
     {
      "type": "rain",
      "color": "#dbe6f2",
-     "amount": 200,
-     "speed": 0.5,
+     "amount": 160,
+     "speed": 0.35,
      "slant": 0.06,
      "top": 0.15,
      "bottom": 0.8,
-     "opacity": 0.8
+     "opacity": 0.5,
+     "drops": 3,
+     "fill": 0.45
     }
    ]
   },
