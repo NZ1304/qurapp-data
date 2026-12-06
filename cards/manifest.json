@@ -1,5 +1,5 @@
 {
- "version": "7344b15ff8f7",
+ "version": "bd750b54244a",
  "cards": [
   {
    "num": "0140",
@@ -939,10 +939,10 @@
       ]
      ],
      "horizon": 0.47,
-     "amp": 0.006,
+     "amp": 0.009,
      "freq": 7,
-     "speed": 0.5,
-     "shine": 0.06
+     "speed": 0.6,
+     "shine": 0.08
     },
     {
      "type": "sparkle",
