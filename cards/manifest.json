@@ -1,5 +1,5 @@
 {
- "version": "2fa5ffc62da9",
+ "version": "9e9edf1a76c6",
  "cards": [
   {
    "num": "0140",
@@ -299,7 +299,15 @@
    "description": "« Ô feu, sois fraîcheur et paix pour Abraham » (21:69)",
    "remark": "",
    "verse": "21:69",
-   "rev": "d883208b2d"
+   "rev": "d883208b2d",
+   "fx": [
+    {
+     "type": "heat",
+     "shift": 0.03,
+     "speed": 0.12,
+     "flicker": 0.25
+    }
+   ]
   },
   {
    "num": "0202",
