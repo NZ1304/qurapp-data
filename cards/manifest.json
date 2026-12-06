@@ -1,5 +1,5 @@
 {
- "version": "eacb04bbe511",
+ "version": "57e14c35b122",
  "cards": [
   {
    "num": "0140",
@@ -223,6 +223,41 @@
        0.25
       ]
      ]
+    },
+    {
+     "type": "glint",
+     "shape": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "from": [
+      0.0,
+      0.0
+     ],
+     "to": [
+      1.0,
+      1.0
+     ],
+     "every": 3,
+     "duration": 1.2,
+     "width": 0.14,
+     "color": "#ff3a2a",
+     "opacity": 0.45,
+     "blend": "screen"
     }
    ]
   },
@@ -839,7 +874,24 @@
    "description": "« Dieu l'a élevé vers Lui » (4:158)",
    "remark": "Selon le Coran, il ne fut ni tué ni crucifié (4:157) ; les exégètes divergent sur le détail.",
    "verse": "4:158",
-   "rev": "f52722b02a"
+   "rev": "f52722b02a",
+   "fx": [
+    {
+     "type": "foil",
+     "colors": [
+      "#ffd36b",
+      "#7fb8ff",
+      "#b07cff",
+      "#fff0c8"
+     ],
+     "angle": 125,
+     "period": 0.32,
+     "strength": 0.3,
+     "glare": 0.3,
+     "lines": 2.5,
+     "blend": "overlay"
+    }
+   ]
   },
   {
    "num": "0391",
@@ -1045,7 +1097,96 @@
    "description": "Protège le Prophète de sa main à Uḥud",
    "remark": "Rapporté par al-Bukhārī.",
    "verse": "",
-   "rev": "1c156ea4b4"
+   "rev": "1c156ea4b4",
+   "fx": [
+    {
+     "type": "glint",
+     "shape": [
+      [
+       0.55,
+       0.485
+      ],
+      [
+       0.65,
+       0.49
+      ],
+      [
+       0.74,
+       0.52
+      ],
+      [
+       0.8,
+       0.57
+      ],
+      [
+       0.815,
+       0.63
+      ],
+      [
+       0.79,
+       0.7
+      ],
+      [
+       0.74,
+       0.76
+      ],
+      [
+       0.66,
+       0.8
+      ],
+      [
+       0.57,
+       0.82
+      ],
+      [
+       0.48,
+       0.815
+      ],
+      [
+       0.4,
+       0.79
+      ],
+      [
+       0.34,
+       0.75
+      ],
+      [
+       0.3,
+       0.7
+      ],
+      [
+       0.295,
+       0.64
+      ],
+      [
+       0.32,
+       0.58
+      ],
+      [
+       0.37,
+       0.535
+      ],
+      [
+       0.44,
+       0.5
+      ]
+     ],
+     "from": [
+      0.32,
+      0.52
+     ],
+     "to": [
+      0.78,
+      0.8
+     ],
+     "every": 3,
+     "duration": 1.0,
+     "width": 0.12,
+     "color": "#ffe7c2",
+     "opacity": 0.55,
+     "blend": "screen"
+    }
+   ]
   },
   {
    "num": "0569",
