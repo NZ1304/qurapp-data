@@ -1,5 +1,5 @@
 {
- "version": "99fa26538a37",
+ "version": "d441b8a73a0c",
  "cards": [
   {
    "num": "0140",
@@ -130,7 +130,23 @@
    "description": "Ce jour-là, huit porteront le Trône (69:17)",
    "remark": "Huit anges ou huit rangs : avis divergents.",
    "verse": "69:17",
-   "rev": "573d4a84ec"
+   "rev": "573d4a84ec",
+   "fx": [
+    {
+     "type": "holo",
+     "angle": 125,
+     "period": 0.32,
+     "travel": 1.4,
+     "opacity": 0.15,
+     "blend": "overlay",
+     "colors": [
+      "#ffd36b",
+      "#ffb37a",
+      "#e08ad8",
+      "#9a7bff"
+     ]
+    }
+   ]
   },
   {
    "num": "0163",
@@ -156,7 +172,23 @@
    "description": "Reçoit la connaissance de tous les noms, que les anges ignoraient (2:31-33)",
    "remark": "",
    "verse": "2:31-33",
-   "rev": "379d7676bc"
+   "rev": "379d7676bc",
+   "fx": [
+    {
+     "type": "holo",
+     "angle": 125,
+     "period": 0.32,
+     "travel": 1.4,
+     "opacity": 0.15,
+     "blend": "overlay",
+     "colors": [
+      "#ffd36b",
+      "#b07cff",
+      "#5fd3d0",
+      "#7fa8ff"
+     ]
+    }
+   ]
   },
   {
    "num": "0171",
@@ -273,7 +305,63 @@
    "description": "Au buisson de la vallée sacrée de Ṭuwā : « C'est Moi, Dieu » (20:11-14)",
    "remark": "« Et Dieu parla à Moïse de vive voix » (4:164).",
    "verse": "20:11-14",
-   "rev": "fd9d29dab2"
+   "rev": "fd9d29dab2",
+   "fx": [
+    {
+     "type": "sparkle",
+     "colors": [
+      "#ffffff",
+      "#ffffff",
+      "#ffffff",
+      "#fff3c4",
+      "#fff3c4",
+      "#fff3c4",
+      "#ffd76a",
+      "#ffd76a",
+      "#ffad5a"
+     ],
+     "count": 90,
+     "size": 1.1,
+     "burst": 3,
+     "wave": "soft",
+     "share": 0.15,
+     "opacity": 0.85,
+     "region": [
+      [
+       0.3,
+       0.22
+      ],
+      [
+       0.55,
+       0.15
+      ],
+      [
+       0.8,
+       0.24
+      ],
+      [
+       0.86,
+       0.42
+      ],
+      [
+       0.72,
+       0.58
+      ],
+      [
+       0.5,
+       0.62
+      ],
+      [
+       0.3,
+       0.55
+      ],
+      [
+       0.2,
+       0.4
+      ]
+     ]
+    }
+   ]
   },
   {
    "num": "0259",
@@ -286,7 +374,23 @@
    "description": "Frappe la mer de son bâton : elle s'ouvre comme deux montagnes (26:63)",
    "remark": "",
    "verse": "26:63",
-   "rev": "1f32844d0c"
+   "rev": "1f32844d0c",
+   "fx": [
+    {
+     "type": "holo",
+     "angle": 125,
+     "period": 0.32,
+     "travel": 1.4,
+     "opacity": 0.15,
+     "blend": "overlay",
+     "colors": [
+      "#5fe0d0",
+      "#4fb8ff",
+      "#ffc36b",
+      "#ff9a6b"
+     ]
+    }
+   ]
   },
   {
    "num": "0260",
