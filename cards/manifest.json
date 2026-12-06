@@ -1,5 +1,5 @@
 {
- "version": "bd750b54244a",
+ "version": "584cd0f01fc5",
  "cards": [
   {
    "num": "0140",
@@ -25,7 +25,19 @@
    "description": "Chargé, selon la tradition, de la pluie et de la subsistance",
    "remark": "Nommé dans le Coran avec Gabriel (2:98).",
    "verse": "2:98",
-   "rev": "268d28d675"
+   "rev": "268d28d675",
+   "fx": [
+    {
+     "type": "rain",
+     "color": "#dbe6f2",
+     "amount": 200,
+     "speed": 0.5,
+     "slant": 0.06,
+     "top": 0.15,
+     "bottom": 0.8,
+     "opacity": 0.8
+    }
+   ]
   },
   {
    "num": "0144",
@@ -289,7 +301,17 @@
    "description": "L'arche et le déluge ; l'arche s'arrête sur al-Jūdī (11:44)",
    "remark": "",
    "verse": "11:44",
-   "rev": "3a33bfa078"
+   "rev": "3a33bfa078",
+   "fx": [
+    {
+     "type": "caustics",
+     "horizon": 0.69,
+     "color": "#d9fffa",
+     "scale": 9,
+     "speed": 0.5,
+     "strength": 0.5
+    }
+   ]
   },
   {
    "num": "0199",
@@ -659,7 +681,22 @@
    "description": "Demande à voir Dieu ; la montagne s'effondre et Moïse tombe foudroyé (7:143)",
    "remark": "",
    "verse": "7:143",
-   "rev": "00a96825c2"
+   "rev": "00a96825c2",
+   "fx": [
+    {
+     "type": "fog",
+     "color": "#fad1b8",
+     "scale": 3,
+     "speed": 0.12,
+     "dir": [
+      1,
+      0.3
+     ],
+     "top": 0.25,
+     "bottom": 0.8,
+     "opacity": 0.75
+    }
+   ]
   },
   {
    "num": "0269",
