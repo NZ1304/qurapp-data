@@ -1,5 +1,5 @@
 {
- "version": "dc6ecea081aa",
+ "version": "36d0625de68a",
  "cards": [
   {
    "num": "0140",
@@ -680,7 +680,23 @@
    "description": "L'ascension jusqu'au Lotus de la limite (53:13-18)",
    "remark": "",
    "verse": "53:13-18",
-   "rev": "0711fed629"
+   "rev": "0711fed629",
+   "fx": [
+    {
+     "type": "holo",
+     "colors": [
+      "#ffd36b",
+      "#ff9ad1",
+      "#b07cff",
+      "#7fd8ff"
+     ],
+     "angle": 125,
+     "period": 0.32,
+     "travel": 1.4,
+     "opacity": 0.55,
+     "blend": "overlay"
+    }
+   ]
   },
   {
    "num": "0412",
