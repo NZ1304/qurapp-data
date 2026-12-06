@@ -1,5 +1,5 @@
 {
- "version": "04f9561aad83",
+ "version": "99fa26538a37",
  "cards": [
   {
    "num": "0140",
@@ -693,7 +693,7 @@
      "angle": 125,
      "period": 0.32,
      "travel": 1.4,
-     "opacity": 0.3,
+     "opacity": 0.15,
      "blend": "overlay"
     }
    ]
