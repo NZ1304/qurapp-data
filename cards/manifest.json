@@ -1,5 +1,5 @@
 {
- "version": "5b08f26da210",
+ "version": "dc6ecea081aa",
  "cards": [
   {
    "num": "0140",
@@ -62,7 +62,7 @@
       "#ffe0d0"
      ],
      "count": 70,
-     "size": 1.0,
+     "size": 0.8,
      "burst": 2.6,
      "region": [
       [
@@ -305,13 +305,14 @@
      "type": "sparkle",
      "colors": [
       "#ffffff",
-      "#cfeeff",
-      "#8fd0ff",
-      "#5aaeff"
+      "#ffffff",
+      "#ffffff",
+      "#d6f0ff",
+      "#d6f0ff",
+      "#8fd0ff"
      ],
      "count": 110,
-     "size": 0.8,
-     "cycle": 2.8,
+     "size": 0.7,
      "spread": 0.018,
      "paths": [
       [
@@ -478,7 +479,11 @@
        0.28,
        0.52
       ]
-     ]
+     ],
+     "burst": 3,
+     "wave": "soft",
+     "share": 0.15,
+     "opacity": 0.85
     }
    ]
   },
@@ -693,15 +698,21 @@
     {
      "type": "sparkle",
      "colors": [
-      "#f2b632",
-      "#ff6fae",
-      "#33c9d6",
-      "#9a7bff",
-      "#ffffff"
+      "#ffffff",
+      "#ffffff",
+      "#ffffff",
+      "#ffffff",
+      "#ffffff",
+      "#fff3c4",
+      "#fff3c4",
+      "#fff3c4",
+      "#ffd76a",
+      "#ffd76a",
+      "#ff9ec8",
+      "#8fe3ea"
      ],
      "count": 130,
-     "size": 0.8,
-     "cycle": 2.6,
+     "size": 0.6,
      "region": [
       [
        0.35,
@@ -735,7 +746,11 @@
        0.03,
        0.62
       ]
-     ]
+     ],
+     "burst": 3.5,
+     "wave": "soft",
+     "share": 0.12,
+     "opacity": 0.85
     }
    ]
   },
