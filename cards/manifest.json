@@ -1,5 +1,5 @@
 {
- "version": "9e9edf1a76c6",
+ "version": "7344b15ff8f7",
  "cards": [
   {
    "num": "0140",
@@ -100,7 +100,10 @@
      "color": "#f21f1a",
      "jag": 0.06,
      "intensity": 1,
-     "every": 3
+     "every": 3,
+     "fade": 1.6,
+     "flash": 0.55,
+     "flashColor": "#fff3ee"
     },
     {
      "type": "glint",
