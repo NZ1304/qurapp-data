@@ -1,5 +1,5 @@
 {
- "version": "1e547f8b4d10",
+ "version": "7014f1cfcb3c",
  "cards": [
   {
    "num": "0140",
@@ -976,7 +976,7 @@
    "title": "Le Calife de Karbalāʾ",
    "titleAr": "خَلِيفَةُ يَوْمِ كَرْبَلَاء",
    "description": "Deuxième calife omeyyade ; Karbalāʾ a lieu sous son règne (61 H)",
-   "remark": "Condamné par les chiites et critiqué par de nombreux sunnites.",
+   "remark": "Son règne est largement critiqué par les savants.",
    "verse": "",
    "rev": "e46070e350"
   },
@@ -1014,7 +1014,7 @@
    "nameAr": "أَبُو الحَسَنِ الأَشْعَرِيّ",
    "title": "Le Fondateur de l'ashʿarisme",
    "titleAr": "إِمَامُ الأَشَاعِرَة",
-   "description": "Quitte le muʿtazilisme et fonde une école de théologie sunnite",
+   "description": "Quitte le muʿtazilisme et fonde une école de théologie",
    "remark": "",
    "verse": "",
    "rev": "aa0122d60b"
@@ -1027,7 +1027,7 @@
    "nameAr": "ابْنُ بَابَوَيْه",
    "title": "Le Véridique de Qom",
    "titleAr": "الشَّيْخُ الصَّدُوق",
-   "description": "Auteur de nombreux recueils de hadiths chiites",
+   "description": "Auteur de nombreux recueils de hadiths",
    "remark": "",
    "verse": "",
    "rev": "205883d750"
